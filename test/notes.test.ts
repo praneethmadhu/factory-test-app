@@ -124,3 +124,13 @@ describe("clipStats", () => {
     expect(stats).toEqual({ clip: "scene-01", total: 4, open: 2, resolved: 2, percentResolved: 50 });
   });
 });
+
+describe("paginate past the first page", () => {
+  it("returns a middle page", () => {
+    expect(paginate([1, 2, 3, 4, 5], 2, 2)).toEqual([3, 4]);
+  });
+
+  it("returns a short last page", () => {
+    expect(paginate([1, 2, 3, 4, 5], 2, 4)).toEqual([5]);
+  });
+});
