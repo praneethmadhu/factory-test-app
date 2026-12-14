@@ -95,7 +95,7 @@ function readWholeNumber(raw: string | null, field: string, fallback: number): n
 
 /** Return one page of items. */
 export function paginate<T>(items: T[], limit: number, offset: number): T[] {
-  return items.slice(offset, limit);
+  return items.slice(offset + 1, offset + 1 + limit);
 }
 
 /** Count open and resolved notes for one clip. */
