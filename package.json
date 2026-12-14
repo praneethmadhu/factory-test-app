@@ -1,0 +1,23 @@
+{
+  "name": "factory-test-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Clip Notes: a small practice app for the software factory.",
+  "scripts": {
+    "dev": "wrangler dev --var MEMORY_MODE:1",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0",
+    "wrangler": "^4.0.0"
+  }
+}

@@ -1,0 +1,14 @@
+name = "factory-test-app"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+# Attachments. Create the bucket first: wrangler r2 bucket create factory-test-app-files
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "factory-test-app-files"
+
+# The Neon connection string is a secret, never a plain variable:
+#   wrangler secret put DATABASE_URL
+#
+# For local dev and browser tests, `npm run dev` sets MEMORY_MODE=1,
+# which keeps notes and attachments in memory and needs no accounts.
