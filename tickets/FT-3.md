@@ -2,6 +2,8 @@
 
 **Type:** Bug · **Risk:** Low
 
+**UX:** no
+
 ## What is wrong
 
 Paging through a clip's notes with `limit` and `offset` only works for the first page.
