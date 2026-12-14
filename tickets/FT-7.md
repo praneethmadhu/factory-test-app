@@ -2,6 +2,8 @@
 
 **Type:** Feature · **Risk:** Low
 
+**UX:** no
+
 ## What is wanted
 
 There is no way to fetch one note. Add `GET /notes/:id`.
