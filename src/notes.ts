@@ -110,3 +110,4 @@ export function clipStats(clip: string, notes: Note[]): ClipStats {
     percentResolved: Math.round((resolved / total) * 100),
   };
 }
+// Rehearsal follow-up: fix round 1 (review).
